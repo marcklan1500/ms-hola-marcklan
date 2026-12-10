@@ -68,3 +68,7 @@ Secrets y variables del repo:
 - El Deployment no define `replicas`: las controla el HPA (1 a 3 réplicas, CPU al 80 %).
 - El host de la Route lo genera OpenShift; la Route termina TLS (`edge`).
 - Si ms-chao falla, `/hola` responde 502 con el error en texto plano.
+
+## Autor
+
+Marco Landi ([@marcklan1500](https://github.com/marcklan1500)) — Proyecto final del curso, diciembre de 2026.
